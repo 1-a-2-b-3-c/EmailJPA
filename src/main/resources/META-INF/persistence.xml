@@ -11,14 +11,8 @@
         <exclude-unlisted-classes>false</exclude-unlisted-classes>
 
         <properties>
-            <property name="jakarta.persistence.jdbc.url"
-                value="${DB_URL}"/>
             <property name="jakarta.persistence.jdbc.driver"
                 value="org.postgresql.Driver"/>
-            <property name="jakarta.persistence.jdbc.user" 
-                value="${DB_USER}"/>
-            <property name="jakarta.persistence.jdbc.password" 
-                value="${DB_PASSWORD}"/>
             <property name="jakarta.persistence.schema-generation.database.action"
                 value="create"/>
             <property name="eclipselink.jdbc.connections.min" value="1"/>
